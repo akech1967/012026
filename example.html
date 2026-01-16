@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>example</title>
+    <style>
+      .container {
+        display: grid;
+        background-color: lightgray;
+        padding: 10px;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 5px;
+      }
+      .head {
+        grid-column: 1 / span 6;
+        border: 2px solid black;
+        padding: 4px;
+        font-size: 25px;
+      }
+
+      .sarchevi {
+        grid-column: 1 / span 2;
+        
+        border: 2px solid black;
+        padding: 4px;
+        font-size: 25px;
+      }
+      .content{
+        grid-column: 3/ span 4;
+        border: 2px solid black;
+        padding: 4px;
+        font-size: 18px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+      }
+
+      .footer{
+         grid-column: 1/ span 6;
+        border: 2px solid black;
+        padding: 4px;
+        font-size: 18px;
+        
+      }
+      .one{
+        grid-column: 1/ span 2;
+      }
+      .two{
+        grid-column: 3/ span 2;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header class="head">ეს არის ჰედერი</header>
+      <aside class="sarchevi">ეს არის სარჩევი</aside>
+      <div class="content">
+        <p class="one">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis cumque labore molestiae reprehenderit ducimus atque beatae aperiam saepe. Perferendis sint saepe voluptatem? Tempora vitae cumque nobis nihil repudiandae, nam voluptates.</p>
+        <p class="two">Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam eveniet voluptates neque ratione temporibus repellendus eius, voluptas autem nisi excepturi, repellat voluptate officia perferendis inventore. Voluptate, dolorem! Obcaecati, modi ratione.</p>
+        </div>
+      <footer class="footer">ეს არის ფუტერი</footer>
+    </div>
+  </body>
+</html>
